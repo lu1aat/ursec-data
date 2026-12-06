@@ -929,7 +929,7 @@ let st;
 document.getElementById('search-input').addEventListener('input',e=>{
   clearTimeout(st);const v=e.target.value;
   document.getElementById('search-clear').classList.toggle('visible',!!v);
-  st=setTimeout(()=>{state.query=v;updateAll();},220);
+  st=setTimeout(()=>{const t=v.trim();const nq=t.length>=3?v:'';if(nq===state.query)return;state.query=nq;updateAll();},220);
 });
 document.getElementById('search-clear').addEventListener('click',()=>{
   document.getElementById('search-input').value='';

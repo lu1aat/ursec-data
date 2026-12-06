@@ -403,7 +403,7 @@ mark { background: var(--mark-bg); color: var(--mark-text); padding: 0 1px; bord
 <div id="updates-modal" role="dialog" aria-modal="true" aria-labelledby="updates-modal-title">
   <div id="updates-modal-header">
     <h2 id="updates-modal-title">Historial de actualizaciones</h2>
-    <span class="updates-gen-at">Sitio generado: 2026-11-08 00:08</span>
+    <span class="updates-gen-at">Sitio generado: 2026-12-06 16:59</span>
     <button id="updates-close" type="button" aria-label="Cerrar">✕</button>
   </div>
   <div id="updates-modal-body"></div>
@@ -817,7 +817,7 @@ let st;
 document.getElementById('search-input').addEventListener('input',e=>{
   clearTimeout(st);const v=e.target.value;
   document.getElementById('search-clear').classList.toggle('visible',!!v);
-  st=setTimeout(()=>{state.query=v;updateAll();},220);
+  st=setTimeout(()=>{const t=v.trim();const nq=t.length>=3?v:'';if(nq===state.query)return;state.query=nq;updateAll();},220);
 });
 document.getElementById('search-clear').addEventListener('click',()=>{
   document.getElementById('search-input').value='';

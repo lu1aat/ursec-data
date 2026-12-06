@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-06",
+  "count": 81,
+  "summary": "Se agregaron 81 archivos nuevos: 12 nóminas de noviembre de 2026 (PDF y ODS) de radioaficionados, distintivos especiales, operadores, embarcaciones, banda ciudadana y aeronaves; el informe de reclamos al 31/07/2026, que registra 1.547 reclamos (+50,2% respecto de todo 2025); y 68 resoluciones y otros documentos. Entre las resoluciones hay 17 sanciones por incumplimiento del Registro No Llame (la mayoría apercibimientos u observaciones; multas de 1 a 5 U.R. para Así, Crami, Asem Asistencia y SMI), una multa de 10 U.R. a Corporación Navios Granos por llamadas irregulares al 911, la revocación de la licencia postal OPE143 de Bruy Logística con multa de 10.000 U.I. y el otorgamiento de la licencia OPE 176 a GestionPost. También se incluyen la Res. 301/2026, que reserva por 2 meses los contratos de banda ancha fija por operador, la aprobación del procedimiento de bienes de uso, misiones oficiales a Regulatel (Lisboa) y CITEL (Bogotá) y 39 resoluciones técnicas del Departamento de Administración del Espectro (GIT DAE 129 a 167) sobre licencias de embarcaciones y aeronaves, sedes de exámenes de radioaficionados y sistemas de uso propio.",
+  "files": [
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20Distintivo%20Especial%20NOVIEMBRE%202026.pdf",
+      "filename": "Nomina Distintivo Especial NOVIEMBRE 2026.pdf",
+      "title": "Listado de Distintivos Especiales asignados a Radioaficionados en pdf Noviembre 2026",
+      "category": "Radioaficionados",
+      "ext": "pdf",
+      "summary": "Nómina en PDF de distintivos de llamada especiales asignados a radioaficionados a noviembre de 2026: indica distintivo, titular, fecha de vencimiento y la validez o actividad (concursos y eventos, p. ej. los de CW4C durante 2026)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20Distintivo%20Especial%20NOVIEMBRE%202026.ods",
+      "filename": "Nomina Distintivo Especial NOVIEMBRE 2026.ods",
+      "title": "Listado de Distintivos Especiales asignados a Radioaficionados Noviembre 2026",
+      "category": "Radioaficionados",
+      "ext": "ods",
+      "summary": "Versión en planilla ODS de la nómina de distintivos especiales: una hoja (CX_ESPECIAL) con 313 filas de distintivo, titular, vencimiento y actividad asociada."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20CX%20Vigentes%20NOVIEMBRE%202026.pdf",
+      "filename": "Nomina CX Vigentes NOVIEMBRE 2026.pdf",
+      "title": "Registro de radioaficionados a Noviembre 2026",
+      "category": "Radioaficionados",
+      "ext": "pdf",
+      "summary": "Registro de radioaficionados vigentes a noviembre de 2026 en PDF, con distintivo de llamada (CX), tipo de permiso, titular, categoría actual (p. ej. General) y fecha de vencimiento."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20CX%20Vigentes%20NOVIEMBRE%202026.ods",
+      "filename": "Nomina CX Vigentes NOVIEMBRE 2026.ods",
+      "title": "Registro de radioaficionados a Noviembre 2026",
+      "category": "Radioaficionados",
+      "ext": "ods",
+      "summary": "Planilla ODS del registro de radioaficionados: hoja CX con 1.364 filas de permisos, con las mismas columnas que el PDF (distintivo, permiso, titular, categoría, vencimiento)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20Vigentes%20Radio%20operadores%20NOVIEMBRE%202026.pdf",
+      "filename": "Nomina Vigentes Radio operadores NOVIEMBRE 2026.pdf",
+      "title": "Certificados de operadores de móvil aeronáutico y móvil marítimo pdf Noviembre 2026",
+      "category": "Radiocomunicaciones",
+      "ext": "pdf",
+      "summary": "Nómina en PDF de certificados vigentes de operadores de los servicios móvil aeronáutico y móvil marítimo: servicio, tipo de certificado (p. ej. General SMSSM, Radiotelefonista Restringido), titular, nacionalidad y vencimiento."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20Vigentes%20Radio%20operadores%20NOVIEMBRE%202026.ods",
+      "filename": "Nomina Vigentes Radio operadores NOVIEMBRE 2026.ods",
+      "title": "Certificados de operadores de móvil aeronáutico y móvil marítimo Ods Noviembre 2026",
+      "category": "Radiocomunicaciones",
+      "ext": "ods",
+      "summary": "Planilla ODS de certificados de operadores aeronáuticos y marítimos: una hoja con 156 filas."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20Vigentes%20Embarcaciones%20NOVIEMBRE%202026.pdf",
+      "filename": "Nomina Vigentes Embarcaciones NOVIEMBRE 2026.pdf",
+      "title": "Estaciones a bordo de embarcaciones Pdf",
+      "category": "Móvil marítimo",
+      "ext": "pdf",
+      "summary": "Nómina en PDF de estaciones radioeléctricas de barco vigentes: distintivo, nombre de la embarcación, titular, vencimiento del permiso, MMSI y teléfono de contacto."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20Vigentes%20Embarcaciones%20NOVIEMBRE%202026.ods",
+      "filename": "Nomina Vigentes Embarcaciones NOVIEMBRE 2026.ods",
+      "title": "Estaciones a bordo de embarcaciones Ods",
+      "category": "Móvil marítimo",
+      "ext": "ods",
+      "summary": "Planilla ODS de estaciones a bordo de embarcaciones: una hoja con 250 filas."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20Vigentes%20Banda%20Ciudadana%20NOVIEMBRE%202026.pdf",
+      "filename": "Nomina Vigentes Banda Ciudadana NOVIEMBRE 2026.pdf",
+      "title": "Listado de estaciones de banda ciudadana pdf Noviembre 2026",
+      "category": "Banda ciudadana",
+      "ext": "pdf",
+      "summary": "Listado en PDF de permisos de estaciones de banda ciudadana vigentes (distintivo CVC, titular y vencimiento)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20Vigentes%20Banda%20Ciudadana%20NOVIEMBRE%202026.ods",
+      "filename": "Nomina Vigentes Banda Ciudadana NOVIEMBRE 2026.ods",
+      "title": "Listado de estaciones de banda ciudadana ods Noviembre 2026",
+      "category": "Banda ciudadana",
+      "ext": "ods",
+      "summary": "Planilla ODS de banda ciudadana: una hoja con 265 filas de distintivo, titular y vencimiento."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20Aeronaves%20vigentes%20NOVIEMBRE%202026.pdf",
+      "filename": "Nomina Aeronaves vigentes NOVIEMBRE 2026.pdf",
+      "title": "Estaciones a bordo de aeronaves Pdf Noviembre 2026",
+      "category": "Servicio móvil aeronáutico",
+      "ext": "pdf",
+      "summary": "Nómina en PDF de estaciones a bordo de aeronaves: distintivo, fabricante, modelo, tipo de servicio (p. ej. privado), titular y vencimiento del permiso."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Nomina%20Aeronaves%20vigentes%20NOVIEMBRE%202026.ods",
+      "filename": "Nomina Aeronaves vigentes NOVIEMBRE 2026.ods",
+      "title": "Estaciones a bordo de aeronaves Ods Noviembre 2026",
+      "category": "Servicio móvil aeronáutico",
+      "ext": "ods",
+      "summary": "Planilla ODS de estaciones a bordo de aeronaves: una hoja con 92 filas."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Informe_Reclamos_31_Julio_2026_Claridad_Sectores.pdf",
+      "filename": "Informe_Reclamos_31_Julio_2026_Claridad_Sectores.pdf",
+      "title": "Informe sobre reclamos al 31 de julio de 2026",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Informe del Plan Estratégico Quinquenal con corte al 31/07/2026: 1.547 reclamos en enero-julio de 2026, 517 más que en todo 2025 (1.030) y un 50,2% por encima del año anterior. El 86,8% corresponde a telecomunicaciones y el 13,2% a postales; la serie anual va de 780 (2021) a 1.030 (2025), con un descenso en 2024."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Res%20301_026.pdf",
+      "filename": "Res 301_026.pdf",
+      "title": "Resolución 301/2026 - Se reserva información ante una Solicitud de Acceso a la Información Pública",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2026-71-1-000674. A raíz de un pedido de acceso a la información pública (Ley 18.381) de Gustavo Gómez sobre contratos de banda ancha fija por operador al 30/06/2026, declara esa información reservada por 2 meses porque se está ajustando para el Informe de Mercado de Telecomunicaciones a junio de 2026. Se notifica al solicitante."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/Formulario_Consulta_P%C3%BAblica_Tractoral%20%281%29.docx",
+      "filename": "Formulario_Consulta_Pública_Tractoral (1).docx",
+      "title": "Formulario para la Consulta Pública",
+      "category": "No Vigente",
+      "ext": "docx",
+      "summary": "Formulario para la consulta pública sobre 'Tractoral', publicado en la categoría 'No Vigente'. El DOCX no tiene texto extraíble (probablemente imagen), por lo que no se pudo leer su contenido."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/292_2023-71-1-0001431-Denuncia_Reg_No_llame-ARCOBELL_SA.pdf",
+      "filename": "292_2023-71-1-0001431-Denuncia_Reg_No_llame-ARCOBELL_SA.pdf",
+      "title": "Resolución 292/2026 - Sanción a Arcobell S.A por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2023-71-1-0001431. Tras 2 denuncias por contactos a usuarios inscriptos en No Llame (la empresa alegó haber omitido la consulta del Registro), impone a Arcobell S.A. un apercibimiento por incumplir el art. 4 lit. d del Decreto 132/022."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/293_2023-71-1-0001795-Denuncia_Reg_No_llame-PASS_CARD_SOCIEDAD_AN%C3%93NIMA.pdf",
+      "filename": "293_2023-71-1-0001795-Denuncia_Reg_No_llame-PASS_CARD_SOCIEDAD_ANÓNIMA.pdf",
+      "title": "Resolución 293/2026 - Sanción a Pass Card Sociedad Anónima por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2023-71-1-0001795. Denuncia por contacto a un inscripto en No Llame; la empresa alegó un error involuntario en la actualización del registro. Se impone a Pass Card S.A. una Observación por incumplir el art. 4 lit. d del Decreto 132/022."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/294_2024-71-1-0000182-Denuncia_Reg_No_llame-PASS_CARD_SA.pdf",
+      "filename": "294_2024-71-1-0000182-Denuncia_Reg_No_llame-PASS_CARD_SA.pdf",
+      "title": "Resolución 294/2026 - Sanción a Pass Card S.A por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000182. Denuncia por contacto a un usuario inscripto en No Llame; se impone a Pass Card S.A. un apercibimiento por incumplir el art. 4 lit. d del Decreto 132/022."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/295_2024-71-1-0000733-Sanci%C3%B3n_Lllamada_911-CORPORACION_NAVIOS_GRANOS_S.pdf",
+      "filename": "295_2024-71-1-0000733-Sanción_Lllamada_911-CORPORACION_NAVIOS_GRANOS_S.pdf",
+      "title": "Resolución 295/2026 - Sanción de multa a Corporación Navios Granos S.A",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000733. Corporación Navios Granos S.A. (Nueva Palmira, Colonia) realizó 20 llamadas irregulares al 911 en abril de 2023 (art. 103 de la Ley 19.889); se le impone una multa de 10 U.R."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/296_2024-71-1-0000438-Declaraci%C3%B3n_Incobrable-__Jos%C3%A9_Godofredo_Olivera_Medina.pdf",
+      "filename": "296_2024-71-1-0000438-Declaración_Incobrable-__José_Godofredo_Olivera_Medina.pdf",
+      "title": "Resolución 296/2026 - Declarar incobrable la deuda a los efectos contables de José Godofredo Olivera Medina",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000438. Declara incobrable, a efectos contables, la deuda de José Godofredo Olivera Medina (Salto) por $ 22.319 por uso de frecuencias de un sistema de radiocomunicaciones de uso propio autorizado en 2006."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/298_2024-71-1-0001758_-Licencia_Postal_BRUY_LOGISTICA_SAS.pdf",
+      "filename": "298_2024-71-1-0001758_-Licencia_Postal_BRUY_LOGISTICA_SAS.pdf",
+      "title": "Resolución 298/2026 - Revocar la licencia postal número OPE143",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0001758. Revoca la licencia postal OPE143 de Bruy Logística SAS, que no renovó el certificado anual vencido el 21/03/2024, y la da de baja del Registro de Prestadores Postales. Además la sanciona con multa de 10.000 unidades indexadas y dispone comunicarlo a DGI y BPS."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/299_2026-71-1-0000738_LISBOA.pdf",
+      "filename": "299_2026-71-1-0000738_LISBOA.pdf",
+      "title": "Resolución 299/2026 - Misión oficial Gonzalo Balseiro 29° Asamblea Plenaria de Regulatel que tendrá lugar en Lisboa",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2026-71-1-0000738. Designa en misión oficial al Ec. Gonzalo Balseiro entre el 14 y el 19 de diciembre para la 29.ª Asamblea Plenaria de Regulatel en Lisboa (16 y 17 de diciembre), donde ANACOM asumirá la presidencia 2027. Otorga 3 días de viático."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/300_2026-71-1-0000712_Aprobacion_procedimiento_BIENES_de_USO_001%20%281%29.pdf",
+      "filename": "300_2026-71-1-0000712_Aprobacion_procedimiento_BIENES_de_USO_001 (1).pdf",
+      "title": "Resolución 300/2026 - Aprobación del procedimiento de bienes de uso",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2026-71-1-0000712. Aprueba el procedimiento BIENES DE USO 001 para la gestión de inventarios de URSEC, con anexos de formularios (inventario inicial, altas), en respuesta a la recomendación del Tribunal de Cuentas sobre recuentos físicos de bienes."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/279_2024-71-1-0000165-Denuncia_Reg_No_llame-EMPRENDIMIENTOS_VALOR.pdf",
+      "filename": "279_2024-71-1-0000165-Denuncia_Reg_No_llame-EMPRENDIMIENTOS_VALOR.pdf",
+      "title": "Resolución 279/2026 - Sanción a Emprendimientos de Valor SA por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000165. Cinco denuncias por contactos a inscriptos en No Llame; la empresa no compareció. Se impone a Emprendimientos de Valor S.A. un apercibimiento (art. 4 lit. d, Decreto 132/022)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/280_2024-71-1-0000168-_Denuncia_Reg_No_llame-ROMEDAL_SRL.pdf",
+      "filename": "280_2024-71-1-0000168-_Denuncia_Reg_No_llame-ROMEDAL_SRL.pdf",
+      "title": "Resolución 280/2026 - Sanción a Romedal Srl por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000168. Tres denuncias; la empresa respondió que su razón social es Romedal S.R.L. y no 'Auxilio P.C.' sin explicar los contactos. Se le impone una observación (art. 4 lit. d, Decreto 132/022)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/281_2024-71-1-0000231-Denuncia_Reg_No_llame-NUMMI_SA.pdf",
+      "filename": "281_2024-71-1-0000231-Denuncia_Reg_No_llame-NUMMI_SA.pdf",
+      "title": "Resolución 281/2026 - Sanción a Nummi SA por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000231. Una denuncia; Nummi S.A. no evacuó las vistas. Se le impone una Observación por incumplir el art. 4 lit. d del Decreto 132/022."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/282_2024-71-1-0000157-Denuncia_Reg_No_llame-_SECOM.pdf",
+      "filename": "282_2024-71-1-0000157-Denuncia_Reg_No_llame-_SECOM.pdf",
+      "title": "Resolución 282/2026 - Sanción a Secom por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000157. Dos denuncias contra Duende S.R.L. (Secom), que atribuyó las llamadas a los call centers Enatur y Golemio; se le impone una observación por el art. 4 lit. d del Decreto 132/022, ya que responde por contactos hechos a través de terceros."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/283_2024-71-1-0000262-Denuncia_Reg_No_Llame-CRAMI_IAMPP.pdf",
+      "filename": "283_2024-71-1-0000262-Denuncia_Reg_No_Llame-CRAMI_IAMPP.pdf",
+      "title": "Resolución 283/2026 - Sanción a Crami Iampp por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000262. Dos denuncias; Crami Iampp no estaba inscripta en el Registro. Se le impone una multa de 2 U.R. (art. 4 lit. a) y una Observación (art. 4 lit. d) del Decreto 132/022."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/284_2024-71-1-0000270-Denuncia_Reg_No_llame-CANTAMAR_SA_ACOMPA%C3%91A.pdf",
+      "filename": "284_2024-71-1-0000270-Denuncia_Reg_No_llame-CANTAMAR_SA_ACOMPAÑA.pdf",
+      "title": "Resolución 284/2026 - Sanción a Acompaña por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000270. Una denuncia contra Cantamar S.A. (Acompaña), que sí está inscripta pero no evacuó la vista. Se le impone una observación (art. 4 lit. d, Decreto 132/022)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/285_2024-71-1-0000259-Denuncia_Reg_No_llame-_INASTAR_SA_-ASEM_ASISTENCIA.pdf",
+      "filename": "285_2024-71-1-0000259-Denuncia_Reg_No_llame-_INASTAR_SA_-ASEM_ASISTENCIA.pdf",
+      "title": "Resolución 285/2026 - Sanción a Asem Asistencia por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000259. Dos denuncias contra Inastar S.A. (Asem Asistencia), no inscripta en el Registro. Se le impone una multa de 2 U.R. (art. 4 lit. a) y una Observación (art. 4 lit. d)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/286_2024-71-1-0000263_-Denuncia_Reg_No_Llame-ASOCIACI%C3%93N_ESPA%C3%91OLA.pdf",
+      "filename": "286_2024-71-1-0000263_-Denuncia_Reg_No_Llame-ASOCIACIÓN_ESPAÑOLA.pdf",
+      "title": "Resolución 286/2026 - Sanción a Asociación Española por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000263. La llamada denunciada (14/12/2022) fue posterior a que el número se diera de alta, pese a que la empresa había consultado el Registro el 18/11/2022. Se impone a la Asociación Española (Española Móvil) una Observación por el art. 4 lit. d."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/287_2023-71-1-0001821-Decl_Incobrable_LUCAR_SOLYMAR_SRL_.pdf",
+      "filename": "287_2023-71-1-0001821-Decl_Incobrable_LUCAR_SOLYMAR_SRL_.pdf",
+      "title": "Resolución 287/2026 - Declarar incobrable la deuda a los efectos contables de la empresa Lucar Solymar SRL",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2023-71-1-0001821. Declara incobrable, a efectos contables, la deuda de Lucar Solymar S.R.L. (Canelones) por $ 40.544 por uso de frecuencias, más multas y recargos."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/288_2026-71-1-0000750-Licencia_Postal_-RODRIGUEZ_SANDIN_PABLO_MARTIN_GestionPost.pdf",
+      "filename": "288_2026-71-1-0000750-Licencia_Postal_-RODRIGUEZ_SANDIN_PABLO_MARTIN_GestionPost.pdf",
+      "title": "Resolución 288/2026 - Licencia postal a GestiónPost",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2026-71-1-0000750. Otorga a Pablo Martín Rodríguez Sandín (GestionPost) la licencia postal OPE 176 y su inscripción en el Registro de Prestadores, con cobertura local total en Montevideo, Maldonado y Canelones y parcial en varias localidades de San José."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/289_2026-71-1-0000704-Resoluciones_GIT-DAE_atrib_delegadas-_Agosto_2026.pdf",
+      "filename": "289_2026-71-1-0000704-Resoluciones_GIT-DAE_atrib_delegadas-_Agosto_2026.pdf",
+      "title": "Resolución 289/2026 - Publicación resoluciones Departamento Administración del Espectro de la GIT",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Dispone publicar las resoluciones de setiembre de 2026 del Departamento Administración del Espectro (nros. 153 en adelante) y reserva los parámetros técnico-administrativos de los sistemas (art. 9 lit. D, Ley 18.381)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/290_2026-71-1-0000631-_Resoluciones_GIT-DAE_-Atrib_Delegadas-Agosto_2026.pdf",
+      "filename": "290_2026-71-1-0000631-_Resoluciones_GIT-DAE_-Atrib_Delegadas-Agosto_2026.pdf",
+      "title": "Resolución 290/2026 - Publicación resoluciones Departamento Administración del Espectro de la GIT",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Dispone publicar las resoluciones de agosto de 2026 del Departamento Administración del Espectro (desde la 129, Bepellmar S.A.) y reserva los parámetros técnicos de los sistemas, conforme a la Ley 18.381."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/291_2026-71-1-0000685-Misi%C3%B3n_oficial_48_Reuni%C3%B3n_del_CCP_II_Radiocomunicaciones-_Bogot%C3%A1__Colombia.pdf",
+      "filename": "291_2026-71-1-0000685-Misión_oficial_48_Reunión_del_CCP_II_Radiocomunicaciones-_Bogotá__Colombia.pdf",
+      "title": "Resolución 291/2026 - Misión oficial Héctor Budé y Santiago Álvarez 48° Reunión del CCPPII Bogotá, Colombia",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2026-71-1-0000685. Designa en misión oficial a Héctor Budé (jefe del Dpto. de Administración del Espectro) y Santiago Álvarez entre el 29/11 y el 05/12/2026 para la 48.ª reunión del CCP.II de CITEL (radiocomunicaciones) en Bogotá."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/267_2023-71-1-0001458-_Denuncia_Reg_No_llame-_ASI%20%281%29.pdf",
+      "filename": "267_2023-71-1-0001458-_Denuncia_Reg_No_llame-_ASI (1).pdf",
+      "title": "Resolución 267/2026 - Sanción a Así por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2023-71-1-0001458. Siete denuncias contra Administradora de Soluciones Integrales S.A. 'Así', que no estaba inscripta en el Registro al momento de los contactos. Se le impone una multa de 1 U.R. (art. 4 lit. d, Decreto 132/022)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/268_2023-71-1-0001520-Denuncia_No_llame-_EQUIFAX.pdf",
+      "filename": "268_2023-71-1-0001520-Denuncia_No_llame-_EQUIFAX.pdf",
+      "title": "Resolución 268/2026 - Sanción a Equifax Uruguay Sociedad Anónima por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2023-71-1-0001520. Una denuncia por contacto a un inscripto en No Llame; se impone a Equifax Uruguay S.A. un apercibimiento (art. 4 lit. d, Decreto 132/022)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/269_2024-71-1-0000136-_Denuncia_No_llame-DIRECTV.pdf",
+      "filename": "269_2024-71-1-0000136-_Denuncia_No_llame-DIRECTV.pdf",
+      "title": "Resolución 269/2026 - Sanción a Directv por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000136. Denuncia por contacto a un inscripto en No Llame; se impone a DIRECTV de Uruguay Ltda. una observación por el art. 4 lit. d del Decreto 132/022."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/270_2024-71-1-0000266-Denuncia_No_llame-SMI.pdf",
+      "filename": "270_2024-71-1-0000266-Denuncia_No_llame-SMI.pdf",
+      "title": "Resolución 270/2026 - Sanción a Smi por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000266. Denuncias contra Servicio Médico Integral (SMI) por contactar a inscriptos en No Llame; se le impone una multa de 5 U.R. por incumplir el art. 4 del Decreto 132/022, la más alta de la tanda en este rubro."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/271_2023-71-1-0001466-Denuncia_No_llame-EMACOM.pdf",
+      "filename": "271_2023-71-1-0001466-Denuncia_No_llame-EMACOM.pdf",
+      "title": "Resolución 271/2026 - Sanción a Acude Servicios de Acompañantes por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2023-71-1-0001466. Denuncia contra Emacom S.R.L. (Acude Servicios de Acompañantes); se le impone una Observación por el art. 4 lit. d del Decreto 132/022."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-11/272_2023-71-1-0000079-Denuncia_Reg_No_llame-VIDA%20%281%29.pdf",
+      "filename": "272_2023-71-1-0000079-Denuncia_Reg_No_llame-VIDA (1).pdf",
+      "title": "Resolución 272/2026 - Sanción a Vida por incumplimiento del Registro Nacional No Llame",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2024-71-1-0000079. Denuncia contra Vida (Central de Acompañantes S.A.); se le impone una Observación por el art. 4 lit. d del Decreto 132/022."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/167%20-%207422%20-%20ISLE%C3%91A%20S.R.L.%20Y%20OTROS.pdf",
+      "filename": "167 - 7422 - ISLEÑA S.R.L. Y OTROS.pdf",
+      "title": "Resolución GIT DAE 167 - 7422 - Isleña S.R.L. y otros",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Resuelve solicitudes de Isleña S.R.L., Mario Andrés Ferro Mutuberria y Club Uruguayo de Vuelo Acrobático (trámites 7422, 8163 y 8271) para licenciar estaciones radioeléctricas a bordo de embarcaciones/aeronaves."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/166%20-%208560%20-%20LOS%20CIPRESES%20S.A..pdf",
+      "filename": "166 - 8560 - LOS CIPRESES S.A..pdf",
+      "title": "Resolución GIT DAE 166 - 8560 - Los Cipreses S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-8560: licencia de la estación radioeléctrica de la embarcación 'China Zorrilla', solicitada por Los Cipreses S.A."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/165%20-%200653%20-%20INGENER%20S.A..pdf",
+      "filename": "165 - 0653 - INGENER S.A..pdf",
+      "title": "Resolución GIT DAE 165 - 0653 - Ingener S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2026-71-1-0653: modificación del número de estaciones del sistema de radiocomunicaciones autorizado a Ingener S.A."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/163%20-%207792%20-%20RADIO%20CLUB%20URUGUAYO.pdf",
+      "filename": "163 - 7792 - RADIO CLUB URUGUAYO.pdf",
+      "title": "Resolución GIT DAE 163 - 7792 - Radio Club Uruguayo",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Designa en comisión de servicio a Marcelino Capdevielle para concurrir a la sede del Radio Club Uruguayo (Montevideo) en el Examen Mensual de Radioaficionados de setiembre de 2026."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/164%20-%208163%20-%20MARIO%20ANDRES%20FERRO%20MUTUBERRIA.pdf",
+      "filename": "164 - 8163 - MARIO ANDRES FERRO MUTUBERRIA.pdf",
+      "title": "Resolución GIT DAE 164 - 8163 - Mario Andrés Ferro Mutuberria",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-8163: asignación de distintivo de llamada y licencia de la estación de la embarcación 'Mila', de Mario Andrés Ferro Mutuberria."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/157%20-%207485%20-%20GOMISTAR%20S.A..pdf",
+      "filename": "157 - 7485 - GOMISTAR S.A..pdf",
+      "title": "RESOLUCIÓN GIT DAE - 157 - 7485 - Gomistar S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-7485: licencia de la estación radioeléctrica de la embarcación 'San Bult', solicitada por Gomistar S.A."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/158%20-%207844%20-%20CENTRO%20DE%20RADIO%20AFICIONADOS%20DE%20ROCHA_0.pdf",
+      "filename": "158 - 7844 - CENTRO DE RADIO AFICIONADOS DE ROCHA_0.pdf",
+      "title": "RESOLUCIÓN GIT DAE - 158 - 7844 - Centro de Radio Aficionados de Rocha",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-7844: autoriza al Centro de Radio Aficionados de Rocha como sede del Examen Mensual de setiembre de 2026 en Rocha."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/159%20-%207844%20-%20CENTRO%20DE%20RADIO%20AFICIONADOS%20DE%20ROCHA.pdf",
+      "filename": "159 - 7844 - CENTRO DE RADIO AFICIONADOS DE ROCHA.pdf",
+      "title": "RESOLUCIÓN GIT DAE -159 - 7844 - Centro de Radio Aficionados de Rocha",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-7844: designa al funcionario que concurrirá a la sede de Rocha del Examen Mensual de Radioaficionados, a raíz de la Res. 158."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/160%20-%207792%20-%20RADIO%20CLUB%20URUGUAYO.pdf",
+      "filename": "160 - 7792 - RADIO CLUB URUGUAYO.pdf",
+      "title": "Resolución GIT DAE 160 - 7792 - Radio Club Uruguayo",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-7792: autoriza al Radio Club Uruguayo como sede del Examen Mensual de setiembre de 2026 en Montevideo."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/161%20-%207802%20-%20RADIO%20CLUB%20PAYSANDU.pdf",
+      "filename": "161 - 7802 - RADIO CLUB PAYSANDU.pdf",
+      "title": "Resolución GIT DAE 161 - 7802 - Radio Club Paysandú",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-7802: autoriza al Radio Club Paysandú como sede del Examen Mensual de noviembre de 2026 en Paysandú."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/162%20-%200640%20BLUE%20BIRD%20S.A..pdf",
+      "filename": "162 - 0640 BLUE BIRD S.A..pdf",
+      "title": "Resolución GIT DAE 162 - 0640 - Blue Bird S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Resolución GIT DAE 162 (trámite 0640, Blue Bird S.A.). El PDF no tiene texto extraíble (probablemente escaneado), por lo que no se pudo leer su contenido."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/156%20-%206613%20-%20MARINA%20S.R.L.%20Y%20OTROS.pdf",
+      "filename": "156 - 6613 - MARINA S.R.L. Y OTROS.pdf",
+      "title": "RESOLUCIÓN GIT DAE - 156 - 6613 - Marina S.R.L. y otros",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Resuelve las solicitudes de Marina S.R.L., Dimartours S.R.L. y Marina Alta S.R.L. (trámites 6613, 6617, 6621, 6662, 6667 y 7282) para licenciar las estaciones de varias embarcaciones."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/153%20-%201306%20SAMIFRUITS%20URUGUAY%20S.A..pdf",
+      "filename": "153 - 1306 SAMIFRUITS URUGUAY S.A..pdf",
+      "title": "Resolución GIT DAE 153 – 1306 - Samifruits Uruguay S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Resolución GIT DAE 153 (trámite 1306, Samifruits Uruguay S.A.). El PDF no tiene texto extraíble (probablemente escaneado), por lo que no se pudo leer su contenido."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/154%20-%200617%20-%20GANDRIA%20S.A..pdf",
+      "filename": "154 - 0617 - GANDRIA S.A..pdf",
+      "title": "RESOLUCIÓN GIT DAE -154 - 0617 - Gandria S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2026-71-1-0617: HTOAF Valleluna Agroindustry S.A. (antes Gandria S.A.) solicita la baja de la autorización de radiocomunicaciones que tenía otorgada."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-10/155%20-%207484%20-%20SERVICIOS%20MARITIMOS%20S.A..pdf",
+      "filename": "155 - 7484 - SERVICIOS MARITIMOS S.A..pdf",
+      "title": "RESOLUCIÓN GIT DAE - 155 - 7484 - Servicios Marítimos S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-7484: asignación de distintivo de llamada y licencia de la estación de la embarcación 'Argos', de Servicios Marítimos S.A."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/152%20-%207366%20-%20CENTRO%20DE%20RADIOAFICIONADOS%20DE%20ROCHA.pdf",
+      "filename": "152 - 7366 - CENTRO DE RADIOAFICIONADOS DE ROCHA.pdf",
+      "title": "Resolución GIT DAE 152 - 7366 - Centro de Radioaficionados de Rocha",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-7366: el Centro de Radioaficionados de Rocha desiste de ser sede del Examen Mensual de agosto de 2026 y se deja sin efecto lo dispuesto por la Res. 132."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/151%20-%207103%20-%20ZASCUL%20S.A..pdf",
+      "filename": "151 - 7103 - ZASCUL S.A..pdf",
+      "title": "Resolución GIT DAE 151 - 7103 - Zascul S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-1-7103: asigna a la embarcación 'Olivia' (Zascul S.A.) el distintivo CXZW4 y el MMSI 770576392, y fija un plazo de 10 días hábiles para completar requisitos de la licencia."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/149%20-%201310%20-%20PABLO%20MART%C3%8DN%20ARE%C3%81N%20V%C3%81ZQUEZ.pdf",
+      "filename": "149 - 1310 - PABLO MARTÍN AREÁN VÁZQUEZ.pdf",
+      "title": "Resolución GIT DAE 149 - 1310 - Pablo Martín Areán Vázquez",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-1310: revoca el distintivo CVT3280 y el MMSI 770576237 asignados a la embarcación 'Vendaval' (titular Pablo Martín Areán Vázquez)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/150%20-%206960%20-%20TAMARA%20PAULA%20TARACIUK%20BRONER.pdf",
+      "filename": "150 - 6960 - TAMARA PAULA TARACIUK BRONER.pdf",
+      "title": "Resolución GIT DAE 150 - 6960 - Tamara Paula Taraciuk Broner",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6960: licencia de la estación radioeléctrica de la embarcación 'Patraco', solicitada por Tamara Paula Taraciuk Broner."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/148%20-%206978%20-%20PUNTA%20YACHTING%20S.A.S..pdf",
+      "filename": "148 - 6978 - PUNTA YACHTING S.A.S..pdf",
+      "title": "Resolución GIT DAE 148 - 6978 - Punta Yachting S.A.S.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6978: asignación de distintivo y licencia de la estación de la embarcación 'Black Chippy', de Punta Yachting S.A.S."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/146%20-%206873%20-%20DEL%20VIENTO%20S.A.S..pdf",
+      "filename": "146 - 6873 - DEL VIENTO S.A.S..pdf",
+      "title": "Resolución GIT DAE 146 - 6873 - Del Viento S.A.S.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6873: licencia de la estación radioeléctrica a bordo de la aeronave CX-PYA, solicitada por Del Viento S.A.S."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/147%20-%205724%20-%20SAMUEL%20BORENSZTEJN%20SZLECK.pdf",
+      "filename": "147 - 5724 - SAMUEL BORENSZTEJN SZLECK.pdf",
+      "title": "Resolución GIT DAE 147 - 5724 - Samuel Borensztejn Szleck",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-5724: licencia de la estación de la embarcación 'Upa', solicitada por Samuel Borensztejn Szlecki."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/140%20-%206621%20-%20DIMARTOURS%20S.R.L..pdf",
+      "filename": "140 - 6621 - DIMARTOURS S.R.L..pdf",
+      "title": "Resolución GIT DAE140 - 6621 - Dimartours S.R.L.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6621: asigna a la embarcación 'Yuyo II' (Dimartours S.R.L.) el distintivo CXOZ y el MMSI 770576334, con 10 días hábiles para completar requisitos."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/141%20-%206667%20-%20DIMARTOURS%20S.R.L..pdf",
+      "filename": "141 - 6667 - DIMARTOURS S.R.L..pdf",
+      "title": "Resolución GIT DAE 141 - 6667 - Dimartours S.R.L.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6667: asigna a la embarcación 'Horizonte III' (Dimartours S.R.L.) el distintivo CVT3309 y el MMSI 770576145."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/142%20-%206473%20-%20CENTRO%20DE%20RADIO%20AFICIONADOS%20DE%20ROCHA.pdf",
+      "filename": "142 - 6473 - CENTRO DE RADIO AFICIONADOS DE ROCHA.pdf",
+      "title": "Resolución GIT DAE 142 - 6473 - Centro de Radio Aficionados de Rocha",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6473: designa al funcionario que concurrirá a la sede del Centro de Radio Aficionados de Rocha en el Examen Mensual de agosto de 2026 (a raíz de la Res. 132)."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/143%20-%200393%20-%20MONTE%20CARLO%20TV%20S.A..pdf",
+      "filename": "143 - 0393 - MONTE CARLO TV S.A..pdf",
+      "title": "Resolución GIT DAE 143 - 0393 - Monte Carlo TV S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2026-71-1-0393: modificaciones en la operación y conformación de los sistemas de radiocomunicaciones de uso propio de Monte Carlo TV S.A."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/144%20-%206776%20-%20RADIO%20CLUB%20URUGUAYO.pdf",
+      "filename": "144 - 6776 - RADIO CLUB URUGUAYO.pdf",
+      "title": "Resolución GIT DAE 144 - 6776 - Radio Club Uruguayo",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6776: designa en comisión de servicio a Marcelino Capdevielle para la sede del Radio Club Uruguayo en el Examen Mensual de agosto de 2026 en Montevideo."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/145%20-%200584%20-%20SOCIEDAD%20DE%20AMIGOS%20DE%20LA%20EDUCACION%20POPULAR.pdf",
+      "filename": "145 - 0584 - SOCIEDAD DE AMIGOS DE LA EDUCACION POPULAR.pdf",
+      "title": "Resolución GIT DAE 145 - 0584 - Sociedad de Amigos de la Educación Popular",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2026-71-1-0584: solicitud de la Sociedad de Amigos de la Educación Popular para instalar y operar un sistema de radiocomunicaciones de uso propio en Montevideo."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/138%20-%206662%20-%20DIMARTOURS%20S.R.L..pdf",
+      "filename": "138 - 6662 - DIMARTOURS S.R.L..pdf",
+      "title": "Resolución GIT DAE 138 - 6662 - Dimartours S.R.L.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6662: asigna a la embarcación 'Nausicaa' (Dimartours S.R.L.) el distintivo CXOW y el MMSI 770576337."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/139%20-%206776%20-%20RADIO%20CLUB%20URUGUAYO.pdf",
+      "filename": "139 - 6776 - RADIO CLUB URUGUAYO.pdf",
+      "title": "Resolución GIT DAE 139 - 6776 - Radio Club Uruguayo",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6776: autoriza al Radio Club Uruguayo como sede del Examen Mensual de agosto de 2026 en Montevideo."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/133%20-%206104%20-%20AIRCRAFT%20ARRENDAMIENTOS%20FINANCIEROS%20S.A.%20y%20VOLAIRE%20S.A.S..pdf",
+      "filename": "133 - 6104 - AIRCRAFT ARRENDAMIENTOS FINANCIEROS S.A. y VOLAIRE S.A.S..pdf",
+      "title": "Resolución GIT DAE 133 - 6104 - Aircraft Arredamientos Financieros S.A. y Volaire S.A.S.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámites 2026-71-6104: licencias de las estaciones de aeronaves solicitadas por Aircraft Arrendamientos Financieros S.A. y Volaire S.A.S."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/134%20-%200574%20-%20FORTALEZA%20SEGURIDAD%20S.A.S..pdf",
+      "filename": "134 - 0574 - FORTALEZA SEGURIDAD S.A.S..pdf",
+      "title": "Resolución GIT DAE 134 - 0574 - Fortaleza Segurirdad S.A.S.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2026-71-1-0574: Fortaleza Seguridad S.A.S. informa el número de estaciones de abonado de su sistema de radioalarmas en julio de 2026."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/135%20-%200551%20-%20BRILLADIL%20S.A.S..pdf",
+      "filename": "135 - 0551 - BRILLADIL S.A.S..pdf",
+      "title": "Resolución GIT DAE 135 - 0551 - Brilladil S.A.S.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Expediente 2025-71-1-0622: Brilladil S.A.S. solicita autorización para una estación transmisora en Montevideo que difunda el audio asociado a un autocine."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/136%20-%206660%20-%20GOLANTEX%20S.A..pdf",
+      "filename": "136 - 6660 - GOLANTEX S.A..pdf",
+      "title": "Resolución GIT DAE 136 - 6660 - Golantex S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámites 2026-71-6659 y 6660: licencias de las estaciones de las embarcaciones 'Rokko' y 'Audax Tsuru 20', solicitadas por Golantex S.A."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/137%20-%206594%20-%20GOMISTAR%20S.A..pdf",
+      "filename": "137 - 6594 - GOMISTAR S.A..pdf",
+      "title": "Resolución GIT DAE 137 - 6594 - Gomistar S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6594: licencia de la estación de la embarcación 'Padre Pio', solicitada por Gomistar S.A."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/131%20-%206372%20-%20GOLANTEX%20S.A..pdf",
+      "filename": "131 - 6372 - GOLANTEX S.A..pdf",
+      "title": "Resolución GIT DAE 131 - 6372 - Golantex S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-1-6372: expide en condición provisoria la licencia de la embarcación 'Bremen Hunter' (arrendataria Golantex S.A.), vigente del 1 de agosto al 30 de setiembre de 2026."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/132%20-%206473%20-%20CENTRO%20DE%20RADIO%20AFICIONADOS%20DE%20ROCHA.pdf",
+      "filename": "132 - 6473 - CENTRO DE RADIO AFICIONADOS DE ROCHA.pdf",
+      "title": "Resolución GIT DAE 132 - 6473 - Centro de Radio Aficionados de Rocha",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6473: autoriza al Centro de Radio Aficionados de Rocha como sede del Examen Mensual de agosto de 2026 en Rocha."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/130%20-%205724%20-%20JOSE%20ALEJANDRO%20VAZQUEZ%20CORBO.pdf",
+      "filename": "130 - 5724 - JOSE ALEJANDRO VAZQUEZ CORBO.pdf",
+      "title": "Resolución GIT DAE 130 - 5724 - José Alejandro Vázquez Corbo",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-5724: asignación de distintivo de llamada y licencia de la estación de la embarcación 'Upa', de José Alejandro Vázquez Corbo."
+    },
+    {
+      "url": "https://www.gub.uy/unidad-reguladora-servicios-comunicaciones/sites/unidad-reguladora-servicios-comunicaciones/files/2026-12/129%20-%206033%20-%20BEPELLMAR%20S.A..pdf",
+      "filename": "129 - 6033 - BEPELLMAR S.A..pdf",
+      "title": "Resolución GIT DAE 129 - 6033 - Bepellmar S.A.",
+      "category": "",
+      "ext": "pdf",
+      "summary": "Trámite 2026-71-6033: licencia de la estación radioeléctrica de la embarcación 'Carrasco II', solicitada por Bepellmar S.A."
+    }
+  ]
+}
